@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Nussbickel Law Firm</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+ <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- NAVIGATION -->
+  <header>
+    <div class="nav-container">
+      <div class="logo">The Nussbickel Law Firm</div>
+      <nav>
+        <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+        <ul id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#practice">Practice Areas</a></li>
+          <li><a href="#attorneys">Attorneys</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Justice. Integrity. Commitment.</h1>
+      <p>Providing trusted legal services with excellence and compassion.</p>
+      <button class="btn">Schedule a Consultation</button>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Us</h2>
+    <div class="about">
+      <img src="data:image/jpeg;base64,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" alt="Law Office">
+      <div class="about-text">
+        <p>At The Nussbickel Law Firm, we are committed to providing top-tier legal representation tailored to each client’s unique needs. Our team of experienced attorneys combines in-depth knowledge of the law with a deep understanding of human needs and values.</p>
+        <p>Whether you’re seeking justice, defending your rights, or managing complex corporate matters, our firm stands ready to guide you every step of the way with integrity, precision, and dedication.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRACTICE AREAS -->
+  <section id="practice">
+    <h2>Practice Areas</h2>
+    <div class="practice-grid">
+      <div class="practice-card">
+        <i class="fas fa-gavel"></i>
+        <h3>Criminal Defense</h3>
+        <p>Protecting your rights and ensuring fair representation in all criminal matters.</p>
+      </div>
+      <div class="practice-card">
+        <i class="fas fa-briefcase"></i>
+        <h3>Corporate Law</h3>
+        <p>Advising businesses on compliance, contracts, and corporate governance.</p>
+      </div>
+      <div class="practice-card">
+        <i class="fas fa-handshake"></i>
+        <h3>Family Law</h3>
+        <p>Providing compassionate guidance in divorce, custody, and family disputes.</p>
+      </div>
+      <div class="practice-card">
+        <i class="fas fa-landmark"></i>
+        <h3>Civil Litigation</h3>
+        <p>Representing clients in disputes involving contracts, property, and torts.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ATTORNEYS -->
+  <section id="attorneys">
+    <h2>Our Attorneys</h2>
+    <div class="attorneys-grid">
+          <div class="attorney-card">
+        <img src="https://www.estate.legal/wp-content/uploads/sites/1502216/2021/09/Gregory-J-Nussbickel.jpg" alt="Attorney">
+        <h3>Gregory Nate Nussbickel</h3>
+        <p>Principal and Founder  - Expert in Civil & Corporate Law and Inheritance</p>
+      </div>
+      <div class="attorney-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=500&q=80" alt="Attorney">
+          <h3>Sarah Nussbickel</h3>
+          <p>Founder & Senior Partner - Expert in Civil and Corporate Law</p>
+        </div>
+        <div class="attorney-card">
+          <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=500&q=80" alt="Attorney">
+        <h3>Michael Grant</h3>
+        <p>Criminal Defense Specialist with over 15 years of courtroom experience</p>
+      </div>
+      <div class="attorney-card">
+        <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=500&q=80" alt="Attorney">
+        <h3>Linda Smith</h3>
+        <p>Family Law and Mediation Expert, focused on conflict resolution</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>About Us</h3>
+        <p>The Nussbickel Law Firm is dedicated to delivering outstanding legal representation in civil, corporate, and criminal law matters.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#practice">Practice Areas</a></li>
+          <li><a href="#attorneys">Attorneys</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <p>Email: lawgregory.n@gmail.com</p>
+        <p>Phone: +1 (805) 294-7256</p>
+        <p>Address: 12487 Brantley Commons Ct.Fort Myers, FL 33907</p>
+      </div>
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <div class="socials">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2025 The Nussbickel Law Firm. All Rights Reserved.
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+  </script>
+</body>
+</html>
